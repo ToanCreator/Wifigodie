@@ -37,7 +37,7 @@ Trước khi cài đặt, hãy đảm bảo thiết bị của bạn đáp ứng
 ## 🚀 Hướng dẫn cài đặt
 
 ### Bước 1: Mở cửa sổ dòng lệnh
-* **Windows:** Nhấn tổ hợp phím `Win + R` $\rightarrow$ gõ `cmd` $\rightarrow$ nhấn **Enter**.
+* **Windows:** Nhấn tổ hợp phím `Win + R` > gõ `cmd` > nhấn **Enter**.
 * **Linux / macOS:** Mở **Terminal** từ menu ứng dụng hoặc nhấn `Ctrl + Alt + T`.
 
 ### Bước 2: Tải mã nguồn và khởi chạy
